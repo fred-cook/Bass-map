@@ -61,7 +61,7 @@ Derbyshire,Bless,Derby: Central,DE1 3GU,Guest,2026 Q2,Handpump,,52.92592388,-1.4
 Derbyshire,Brunswick,Derby: Central,DE1 2RU,Guest,2026 Q1,Handpump,,52.916979646875,-1.463928921875
 Derbyshire,Peacock Inn,Derby: Central,DE1 3QS,Guest,2026 Q2,,"""barrel on bar Derby home games"" (June 25). Quality warning May 26",52.926007778571424,-1.4710974642857144
 Derbyshire,Royal Standard,Derby: Central,DE1 2ED,Guest,2026 Q4,Handpump,,52.92479993333333,-1.4731269
-Derbyshire,Tiger,Derby: Central,DE1 2DG,Guest,2026 Q4,,,52.9224497,-1.4767409166666665
+Derbyshire,Tiger,Derby: Central,DE1 2DG,Guest,2026 Q4,,,52.9224497,-1.4767409166666663
 Derbyshire,Oak and Acorn,Derby: Oakwood,DE21 2HT,Guest,2026 Q4,Handpump,£2.80 on a Monday and Tuesday (Oct 26),52.94171611578948,-1.4329326210526316
 Derbyshire,Coach and Horses,Draycott,DE72 3PS,Guest,2026 Q4,Handpump,"""due to a high price from supplier we only occasionally have it""",52.8942226,-1.3405835
 Derbyshire,Kings Head,Duffield,DE56 4EH,Guest,2026 Q2,Handpump,,52.9872532625,-1.4877583291666665
@@ -138,7 +138,7 @@ Gloucs & Bristol,BMI Club,Upton St Leonards,GL4 8AG,Guest,2026 Q2,Handpump,,51.8
 Gloucs & Bristol,White Lion,Westbury on Trym,BS9 3HN,Guest,2026 Q3,Handpump,,51.4950389,-2.6172555
 Hampshire,Chilworth Arms,Chilworth,SO16 7JZ,Guest,2026 Q1,Handpump,,50.9643603,-1.4170954
 Hampshire,Ebenezers,Hythe,SO45 6AR,Guest,2026 Q2,Handpump,,50.8701031,-1.4004845
-Hampshire,Park Inn,Southampton: Shirley,SO16 4FN,Guest,2026 Q4,Handpump,,50.92344726666667,-1.4367134666666665
+Hampshire,Park Inn,Southampton: Shirley,SO16 4FN,Guest,2026 Q4,Handpump,,50.92344726666667,-1.4367134666666663
 Hampshire,Barley Mow,Southsea,PO5 3DE,Guest,2026 Q4,Handpump,,50.7898537,-1.091808075
 Hampshire,Kings Arms,Whitchurch,RG28 7AB,Guest,2026 Q1,Handpump,,51.2295737,-1.3397768
 Hertfordshire,Old Shepherd,Chorleywood,WD3 5JH,Guest,2026 Q2,Handpump,,51.6508874,-0.5147466
@@ -183,7 +183,7 @@ Leicestershire,Cricketers,Leicester: Aylestone,LE2 8AD,Guest,2026 Q2,Handpump,,5
 Leicestershire,Castle,Leicester: Central,LE1 5WH,Guest,2026 Q3,Handpump,,52.632,-1.14047
 Leicestershire,Old Horse,Leicester: Central,LE2 1NE,Guest,2026 Q2,Handpump,,52.6246401,-1.1155809
 Leicestershire,Oat,Little Bowden,LE16 8AN,Guest,2026 Q2,Handpump,Quality warning (May 26),52.476805675,-0.91134615
-Leicestershire,Bell Foundry,Loughborough,LE11 5BL,Guest,2026 Q4,Handpump,,52.77266456666667,-1.2076226666666665
+Leicestershire,Bell Foundry,Loughborough,LE11 5BL,Guest,2026 Q4,Handpump,,52.77266456666667,-1.2076226666666663
 Leicestershire,Needle and Pin,Loughborough,LE11 5BG,Guest,2026 Q3,Handpump,"""Once every couple of months"" (July 2026)",52.7732504,-1.2088189
 Leicestershire,White Hart,Loughborough,LE11 1UD,Guest,2026 Q2,Handpump,,52.7734874,-1.2050414
 Leicestershire,Fox,Lutterworth,LE17 4BN,Guest,2026 Q2,Handpump,,52.45315,-1.20042
@@ -223,7 +223,7 @@ Lincolnshire,Red Lion,Wellingore,LN5 0HW,Guest,2026 Q3,Handpump,,53.0982399,-0.5
 Lincolnshire,Carpenters Arms,Westwoodside,DN9 2AT,Guest,2026 Q3,Handpump,,53.48878655,-0.8681646
 Lincolnshire,Lancaster Inn,Woodhall Spa,LN10 6ST,Guest,2026 Q1,Handpump,,53.15241243,-0.213049125
 Greater London,Toby Carvery,Beckenham BR3,BR3 3HQ,Guest,2026 Q1,Handpump,,51.38971645,-0.0270578
-Greater London,Fox and Hounds,Belgravia SW1W,SW1W 8HR,Guest,2026 Q4,Handpump,,51.4909144,-0.15478542727272726
+Greater London,Fox and Hounds,Belgravia SW1W,SW1W 8HR,Guest,2026 Q4,Handpump,,51.4909144,-0.1547854272727272
 Greater London,Washington,Belsize Park NW3,NW3 4UE,Guest,2026 Q1,Handpump,,51.54590922727272,-0.1624201
 Greater London,Kings Arms,Bethnal Green E2,E2 6EY,Guest,2026 Q3,Handpump,"""rotation; every few months or so""",51.5256938,-0.0657388
 Greater London,Royal Standard,Blackheath SE3,SE3 7JQ,Guest,2026 Q3,Handpump,,51.4767777,0.0187041
@@ -364,7 +364,7 @@ Staffordshire,Inkspot,Leek,ST13 6HX,Guest,2026 Q3,Handpump,,53.10646,-2.0235599
 Staffordshire,Leek Golf Club,Leek,ST13 5RE,Guest,2026 Q2,Handpump,,53.0889198,-2.0248185
 Staffordshire,Valiant,Leek,ST13 5HG,Guest,2026 Q3,Handpump,,53.1057215,-2.0257092
 Staffordshire,Bowling Green,Lichfield,WS13 6QJ,Guest,2026 Q3,Handpump,,52.6791267,-1.8344344
-Staffordshire,George and Dragon,Lichfield,WS13 7AJ,Guest,2026 Q4,Handpump,Quality warning Oct 26,52.68661802142857,-1.8343407571428572
+Staffordshire,George and Dragon,Lichfield,WS13 7AJ,Guest,2026 Q4,Handpump,Quality warning Oct 26,52.68661802142857,-1.8343407571428567
 Staffordshire,Boar,Moddershall,ST15 8TG,Guest,2026 Q2,Handpump,,52.9290366,-2.1110076
 Staffordshire,Ash Inn,Mow Cop,ST7 4NE,Guest,2026 Q1,Handpump,,53.1082757,-2.215782
 Staffordshire,George and Dragon,Newcastle-U-L: Central,ST5 1RH,Guest,2026 Q2,Handpump,,53.0120644,-2.22664405
@@ -473,7 +473,7 @@ North Wales,Crown,Llandegla,LL11 3AD,Guest,2026 Q3,Handpump,,53.0571274,-3.19897
 North Wales,Red Lion,Old Colwyn,LL29 9PL,Guest,2026 Q4,Handpump,,53.2895623,-3.6997124333333335
 North Wales,Cross Keys,Penrhynside,LL30 3DD,Guest,2026 Q3,Handpump,,53.3174458,-3.7819774
 North Wales,Panton Arms,Pentraeth (Anglesey),LL75 8AZ,Guest,2026 Q4,Handpump,,53.2820499,-4.2154971
-North Wales,Ship Inn,Red Wharf Bay,LL75 8RJ,Guest,2026 Q3,Handpump,,53.309864965957445,-4.2087172732522795
+North Wales,Ship Inn,Red Wharf Bay,LL75 8RJ,Guest,2026 Q3,Handpump,,53.309864965957445,-4.20871727325228
 North Wales,Nineteen.57,Talybont,LL43 2AQ,Guest,2026 Q4,Handpump,Islawrffordd Caravan Park,52.7704966,-4.1024816
 North Wales,Pant yr Ardd,Tregarth,LL57 4PL,Guest,2026 Q4,Handpump,,53.189529,-4.090675
 North Wales,Snowdonia Parc,Waunfawr,LL55 4AQ,Guest,2026 Q2,Handpump,,53.1065547,-4.202485
